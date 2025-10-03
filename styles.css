@@ -1,0 +1,81 @@
+/* A modern reset and font */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: hsl(0, 0%, 8%);
+    font-family: 'Inter', sans-serif;
+}
+
+/* The main card container */
+.card {
+    width: 90%;
+    max-width: 420px;
+    background-color: hsl(0, 0%, 12%);
+    padding: 2.5rem; 
+    border-radius: 12px;
+    text-align: center;
+}
+
+/* The profile avatar */
+.card img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    margin-bottom: 1.5rem;
+}
+
+/* Name and Location styles */
+.profile-info h1 {
+    color: hsl(0, 0%, 100%);
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.profile-info .location {
+    color: hsl(75, 94%, 57%); 
+    font-size: 0.875rem;
+    font-weight: 600;
+    margin-top: 0.5rem;
+}
+
+/* The bio text */
+.card .bio {
+    color: hsl(0, 0%, 100%);
+    font-size: 0.875rem;
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+/* The list of links (our buttons) */
+.links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+/* Styling the actual links to look like buttons */
+.links a {
+    display: block;
+    background-color: hsl(0, 0%, 20%);
+    color: hsl(0, 0%, 100%);
+    text-decoration: none;
+    font-weight: 700;
+    padding: 1rem;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, color 0.3s ease; 
+}
+
+/* The interactive hover state for the buttons */
+.links a:hover {
+    background-color: hsl(75, 94%, 57%);
+    color: hsl(0, 0%, 8%);
+}
